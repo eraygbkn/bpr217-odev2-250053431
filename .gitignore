@@ -1,0 +1,10 @@
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+out/
+bin/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries/
+.idea/shelf/
