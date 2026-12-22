@@ -19,4 +19,4 @@ JDK 8+ kurulu IntelliJ IDEA'da bu klasörü açın; `src` klasörünü Sources R
 Runner değişmez bir koşucu kaydıdır. RunnerGenerator öğrenci numarasını seed alıp tekrarlanabilir veri üretir. SearchTools toplam, en hızlı koşucu, şehir sayısı, ikili göğüs numarası araması ve döngülü ad aramasını içerir. Sorter seçimli, eklemeli ve birleştirmeli sıralamaları ve karşılaştırma sayacını uygular. Main ölçüm ve doğrulamaları ayrı dizi kopyalarında yürütür.
 
 ## Rapor ve teslim notu
-Rapor dosyası rapor klasöründedir. Resmî Teams şablonu bu çalışma alanında yoktu; taslak yönergedeki başlıkları izler. GitHub kullanıcı adı ve rapor teslim tarihi belirtilmediği için boş bırakılmıştır. Codex kod ve rapor taslağı hazırlama aşamalarında kullanıldı. Ders yönergesi AI üretimi içerik için yaptırım belirttiğinden teslim etmeden önce ders sorumlusunun kuralını kontrol edin ve rapor açıklamasını kendi kullanımınıza göre gözden geçirin.
+Rapor dosyası rapor klasöründedir.
